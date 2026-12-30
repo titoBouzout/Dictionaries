@@ -1,8 +1,8 @@
 Aragonese Hunspell spelling dictionary
-Version: 0.3.0 (2026-10-13)
+Version: 1.1.0 (2026-11-22)
 Language: Aragonese (an)
 Encoding: UTF-8
-Entries: 21,060
+Entries: 52,001 (including bound stems)
 
 Follows the orthography of the Academia Aragonesa de la Lengua (AAL).
 Includes nominal and verbal inflection, derivation and apostrophe rules.
@@ -10,17 +10,29 @@ This is a word-level spellchecker, not a grammar checker.
 
 Original author: Santiago Paricio.
 Juan Pablo Martínez: contributor since version 0.2 and maintainer of the
-AAL adaptation, linguistic revision and additions in version 0.3.0.
+AAL adaptation, linguistic revision and additions since version 0.3.0.
 
 Copyright (C) 2011 Santiago Paricio <sparicio@gmail.com>
 Copyright (C) 2011-2026 Juan Pablo Martínez <an.spellchecker@gmail.com>
 
 Upstream: https://github.com/Juanpabl/hunspell-an
-Release: https://github.com/Juanpabl/hunspell-an/releases/tag/v0.3.0
+Release: https://github.com/Juanpabl/hunspell-an/releases/tag/v1.1.0
 Contact: an.spellchecker@gmail.com
 
 Version 0.2 used Aragonese Wikipedia and Apertium dictionary word lists.
 Version 0.3 also used the Aragonese Common Voice v25 corpus.
+Versions 1.0 and 1.1 add reviewed vocabulary and inflection from Apertium
+(apertium-arg), checked against DicAra, and a reviewed list of proper names
+from Wikipedia. 
+
+Original Apertium credits (apertium-arg AUTHORS):
+  Copyright 2009-2010 Jimmy O'Regan
+  Copyright 2009-2023 Juan Pablo Martínez
+
+  The Spanish analyser, and the an->es transfer rules, are
+  based on data taken from the apertium-es-ca packages:
+
+  (c) 2005, Universitat d'Alacant (Transducens group)
 
 LICENSE
 SPDX-License-Identifier: MPL-1.1 OR GPL-3.0-or-later OR LGPL-3.0-or-later
